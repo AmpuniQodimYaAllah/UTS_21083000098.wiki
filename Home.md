@@ -1,5 +1,5 @@
 Welcome to the UTS_21083000098!
-Still updating, please be patient :)
+This project is Still updating, please be patient :)
 
 
 ![image](https://github.com/AmpuniQodimYaAllah/UTS_21083000098/assets/137710350/e2c711ad-14c1-4f1b-9a00-cb18af683ee4)
